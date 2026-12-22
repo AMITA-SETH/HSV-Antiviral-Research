@@ -1,0 +1,726 @@
+{
+  "seed": 20261102,
+  "n_bootstrap": 2000,
+  "primary_metric": "average_precision",
+  "temporal_holdout": "not implemented; see module docstring",
+  "label_sets": {
+    "primary_tier_A": {
+      "n": 119,
+      "by_virus": {
+        "HSV1": 89,
+        "HSV2": 30
+      },
+      "directions": {
+        "HSV1_to_HSV2": {
+          "n_train": 89,
+          "n_test": 30,
+          "models": {
+            "frequency_only": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.921,
+              "ap_lift_over_prevalence": 0.0544,
+              "precision_at_95_recall": 0.9259,
+              "spearman": 0.3849,
+              "confusion_at_2x": {
+                "tp": 25,
+                "tn": 0,
+                "fp": 4,
+                "fn": 1,
+                "n_predicted_resistant": 29
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.8031,
+                1.0
+              ],
+              "spearman_ci95": [
+                0.0108,
+                0.6114
+              ]
+            },
+            "conservation_only": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.8255,
+              "ap_lift_over_prevalence": -0.0412,
+              "precision_at_95_recall": 0.8621,
+              "spearman": -0.3793,
+              "confusion_at_2x": {
+                "tp": 26,
+                "tn": 0,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 30
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.6741,
+                0.966
+              ],
+              "spearman_ci95": [
+                -0.6878,
+                -0.0181
+              ]
+            },
+            "structure_only": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.9958,
+              "ap_lift_over_prevalence": 0.1291,
+              "precision_at_95_recall": 0.9615,
+              "spearman": 0.4777,
+              "confusion_at_2x": {
+                "tp": 26,
+                "tn": 0,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 30
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.9825,
+                1.0
+              ],
+              "spearman_ci95": [
+                0.0776,
+                0.7562
+              ]
+            },
+            "structure_only_forest": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 1.0,
+              "ap_lift_over_prevalence": 0.1333,
+              "precision_at_95_recall": 1.0,
+              "spearman": 0.5385,
+              "confusion_at_2x": {
+                "tp": 26,
+                "tn": 0,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 30
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                1.0,
+                1.0
+              ],
+              "spearman_ci95": [
+                0.1463,
+                0.8216
+              ]
+            },
+            "esm_only": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.945,
+              "ap_lift_over_prevalence": 0.0783,
+              "precision_at_95_recall": 0.8621,
+              "spearman": 0.4933,
+              "confusion_at_2x": {
+                "tp": 26,
+                "tn": 0,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 30
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.8545,
+                0.9939
+              ],
+              "spearman_ci95": [
+                0.1621,
+                0.7202
+              ]
+            },
+            "full_model": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.9161,
+              "ap_lift_over_prevalence": 0.0494,
+              "precision_at_95_recall": 0.8621,
+              "spearman": 0.144,
+              "confusion_at_2x": {
+                "tp": 25,
+                "tn": 0,
+                "fp": 4,
+                "fn": 1,
+                "n_predicted_resistant": 29
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.8059,
+                0.988
+              ],
+              "spearman_ci95": [
+                -0.2525,
+                0.5002
+              ]
+            },
+            "full_model_forest": {
+              "n_test": 30,
+              "prevalence": 0.8667,
+              "average_precision": 0.9821,
+              "ap_lift_over_prevalence": 0.1154,
+              "precision_at_95_recall": 0.8929,
+              "spearman": 0.4227,
+              "confusion_at_2x": {
+                "tp": 26,
+                "tn": 0,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 30
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.9464,
+                1.0
+              ],
+              "spearman_ci95": [
+                0.0155,
+                0.7667
+              ]
+            }
+          },
+          "best_by_average_precision": "structure_only_forest"
+        },
+        "HSV2_to_HSV1": {
+          "n_train": 30,
+          "n_test": 89,
+          "models": {
+            "frequency_only": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.7084,
+              "ap_lift_over_prevalence": 0.023,
+              "precision_at_95_recall": 0.7073,
+              "spearman": 0.1818,
+              "confusion_at_2x": {
+                "tp": 61,
+                "tn": 0,
+                "fp": 28,
+                "fn": 0,
+                "n_predicted_resistant": 89
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.6102,
+                0.8068
+              ],
+              "spearman_ci95": [
+                -0.0164,
+                0.3572
+              ]
+            },
+            "conservation_only": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.685,
+              "ap_lift_over_prevalence": -0.0004,
+              "precision_at_95_recall": 0.6905,
+              "spearman": -0.2087,
+              "confusion_at_2x": {
+                "tp": 61,
+                "tn": 0,
+                "fp": 28,
+                "fn": 0,
+                "n_predicted_resistant": 89
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.5663,
+                0.8045
+              ],
+              "spearman_ci95": [
+                -0.4042,
+                -0.0041
+              ]
+            },
+            "structure_only": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.9017,
+              "ap_lift_over_prevalence": 0.2163,
+              "precision_at_95_recall": 0.7436,
+              "spearman": 0.5436,
+              "confusion_at_2x": {
+                "tp": 61,
+                "tn": 4,
+                "fp": 24,
+                "fn": 0,
+                "n_predicted_resistant": 85
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.8269,
+                0.9588
+              ],
+              "spearman_ci95": [
+                0.3573,
+                0.6951
+              ]
+            },
+            "structure_only_forest": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.8248,
+              "ap_lift_over_prevalence": 0.1394,
+              "precision_at_95_recall": 0.6854,
+              "spearman": 0.3712,
+              "confusion_at_2x": {
+                "tp": 61,
+                "tn": 0,
+                "fp": 28,
+                "fn": 0,
+                "n_predicted_resistant": 89
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.709,
+                0.9225
+              ],
+              "spearman_ci95": [
+                0.1591,
+                0.5565
+              ]
+            },
+            "esm_only": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.8569,
+              "ap_lift_over_prevalence": 0.1715,
+              "precision_at_95_recall": 0.6824,
+              "spearman": 0.3807,
+              "confusion_at_2x": {
+                "tp": 55,
+                "tn": 3,
+                "fp": 25,
+                "fn": 6,
+                "n_predicted_resistant": 80
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.7569,
+                0.9361
+              ],
+              "spearman_ci95": [
+                0.15,
+                0.5826
+              ]
+            },
+            "full_model": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.6324,
+              "ap_lift_over_prevalence": -0.053,
+              "precision_at_95_recall": 0.6988,
+              "spearman": -0.002,
+              "confusion_at_2x": {
+                "tp": 59,
+                "tn": 3,
+                "fp": 25,
+                "fn": 2,
+                "n_predicted_resistant": 84
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.5254,
+                0.7744
+              ],
+              "spearman_ci95": [
+                -0.2089,
+                0.2191
+              ]
+            },
+            "full_model_forest": {
+              "n_test": 89,
+              "prevalence": 0.6854,
+              "average_precision": 0.8743,
+              "ap_lift_over_prevalence": 0.189,
+              "precision_at_95_recall": 0.6905,
+              "spearman": 0.3929,
+              "confusion_at_2x": {
+                "tp": 61,
+                "tn": 0,
+                "fp": 28,
+                "fn": 0,
+                "n_predicted_resistant": 89
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.784,
+                0.9417
+              ],
+              "spearman_ci95": [
+                0.1742,
+                0.5882
+              ]
+            }
+          },
+          "best_by_average_precision": "structure_only"
+        }
+      }
+    },
+    "secondary_all_tiers": {
+      "n": 235,
+      "by_virus": {
+        "HSV1": 190,
+        "HSV2": 45
+      },
+      "directions": {
+        "HSV1_to_HSV2": {
+          "n_train": 190,
+          "n_test": 45,
+          "models": {
+            "frequency_only": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9474,
+              "ap_lift_over_prevalence": 0.0585,
+              "precision_at_95_recall": 0.95,
+              "spearman": 0.4162,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 0,
+                "fp": 5,
+                "fn": 0,
+                "n_predicted_resistant": 45
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.872,
+                0.9995
+              ],
+              "spearman_ci95": [
+                0.1766,
+                0.6044
+              ]
+            },
+            "conservation_only": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.8744,
+              "ap_lift_over_prevalence": -0.0145,
+              "precision_at_95_recall": 0.9048,
+              "spearman": 0.1151,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 0,
+                "fp": 5,
+                "fn": 0,
+                "n_predicted_resistant": 45
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.7514,
+                0.9794
+              ],
+              "spearman_ci95": [
+                -0.213,
+                0.4274
+              ]
+            },
+            "structure_only": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9949,
+              "ap_lift_over_prevalence": 0.106,
+              "precision_at_95_recall": 0.9744,
+              "spearman": 0.2619,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 0,
+                "fp": 5,
+                "fn": 0,
+                "n_predicted_resistant": 45
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.9828,
+                1.0
+              ],
+              "spearman_ci95": [
+                -0.0841,
+                0.5487
+              ]
+            },
+            "structure_only_forest": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9905,
+              "ap_lift_over_prevalence": 0.1017,
+              "precision_at_95_recall": 0.95,
+              "spearman": 0.6346,
+              "confusion_at_2x": {
+                "tp": 38,
+                "tn": 2,
+                "fp": 3,
+                "fn": 2,
+                "n_predicted_resistant": 41
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.9727,
+                0.9994
+              ],
+              "spearman_ci95": [
+                0.3558,
+                0.8252
+              ]
+            },
+            "esm_only": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9604,
+              "ap_lift_over_prevalence": 0.0715,
+              "precision_at_95_recall": 0.9048,
+              "spearman": 0.3274,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 0,
+                "fp": 5,
+                "fn": 0,
+                "n_predicted_resistant": 45
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.9039,
+                0.9974
+              ],
+              "spearman_ci95": [
+                0.0084,
+                0.5872
+              ]
+            },
+            "full_model": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9461,
+              "ap_lift_over_prevalence": 0.0572,
+              "precision_at_95_recall": 0.9048,
+              "spearman": 0.2807,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 1,
+                "fp": 4,
+                "fn": 0,
+                "n_predicted_resistant": 44
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.8791,
+                0.9943
+              ],
+              "spearman_ci95": [
+                -0.0286,
+                0.5421
+              ]
+            },
+            "full_model_forest": {
+              "n_test": 45,
+              "prevalence": 0.8889,
+              "average_precision": 0.9871,
+              "ap_lift_over_prevalence": 0.0982,
+              "precision_at_95_recall": 0.95,
+              "spearman": 0.5382,
+              "confusion_at_2x": {
+                "tp": 40,
+                "tn": 0,
+                "fp": 5,
+                "fn": 0,
+                "n_predicted_resistant": 45
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.9614,
+                1.0
+              ],
+              "spearman_ci95": [
+                0.2636,
+                0.7481
+              ]
+            }
+          },
+          "best_by_average_precision": "structure_only"
+        },
+        "HSV2_to_HSV1": {
+          "n_train": 45,
+          "n_test": 190,
+          "models": {
+            "frequency_only": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.6584,
+              "ap_lift_over_prevalence": 0.0426,
+              "precision_at_95_recall": 0.64,
+              "spearman": 0.203,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 0,
+                "fp": 73,
+                "fn": 0,
+                "n_predicted_resistant": 190
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.5839,
+                0.7288
+              ],
+              "spearman_ci95": [
+                0.0622,
+                0.3327
+              ]
+            },
+            "conservation_only": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.6604,
+              "ap_lift_over_prevalence": 0.0446,
+              "precision_at_95_recall": 0.6313,
+              "spearman": -0.0514,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 0,
+                "fp": 73,
+                "fn": 0,
+                "n_predicted_resistant": 190
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.5769,
+                0.7419
+              ],
+              "spearman_ci95": [
+                -0.1899,
+                0.0935
+              ]
+            },
+            "structure_only": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.7754,
+              "ap_lift_over_prevalence": 0.1596,
+              "precision_at_95_recall": 0.6914,
+              "spearman": 0.3482,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 1,
+                "fp": 72,
+                "fn": 0,
+                "n_predicted_resistant": 189
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.6896,
+                0.8641
+              ],
+              "spearman_ci95": [
+                0.2164,
+                0.4692
+              ]
+            },
+            "structure_only_forest": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.7201,
+              "ap_lift_over_prevalence": 0.1043,
+              "precision_at_95_recall": 0.6726,
+              "spearman": 0.2712,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 0,
+                "fp": 73,
+                "fn": 0,
+                "n_predicted_resistant": 190
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.6331,
+                0.8082
+              ],
+              "spearman_ci95": [
+                0.1283,
+                0.4054
+              ]
+            },
+            "esm_only": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.7299,
+              "ap_lift_over_prevalence": 0.1141,
+              "precision_at_95_recall": 0.6054,
+              "spearman": 0.2648,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 0,
+                "fp": 73,
+                "fn": 0,
+                "n_predicted_resistant": 190
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.6522,
+                0.8038
+              ],
+              "spearman_ci95": [
+                0.1287,
+                0.3873
+              ]
+            },
+            "full_model": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.6671,
+              "ap_lift_over_prevalence": 0.0513,
+              "precision_at_95_recall": 0.6188,
+              "spearman": 0.2052,
+              "confusion_at_2x": {
+                "tp": 115,
+                "tn": 1,
+                "fp": 72,
+                "fn": 2,
+                "n_predicted_resistant": 187
+              },
+              "threshold_degenerate": false,
+              "ap_ci95": [
+                0.581,
+                0.7631
+              ],
+              "spearman_ci95": [
+                0.0613,
+                0.3419
+              ]
+            },
+            "full_model_forest": {
+              "n_test": 190,
+              "prevalence": 0.6158,
+              "average_precision": 0.8039,
+              "ap_lift_over_prevalence": 0.1881,
+              "precision_at_95_recall": 0.6667,
+              "spearman": 0.5207,
+              "confusion_at_2x": {
+                "tp": 117,
+                "tn": 0,
+                "fp": 73,
+                "fn": 0,
+                "n_predicted_resistant": 190
+              },
+              "threshold_degenerate": true,
+              "ap_ci95": [
+                0.7297,
+                0.8741
+              ],
+              "spearman_ci95": [
+                0.4068,
+                0.625
+              ]
+            }
+          },
+          "best_by_average_precision": "full_model_forest"
+        }
+      }
+    }
+  }
+}

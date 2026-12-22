@@ -1,0 +1,562 @@
+{
+  "seed": 20261102,
+  "n_draws": 100,
+  "n": 119,
+  "primary_metric": "average_precision",
+  "control": "size- and class-matched random draw",
+  "correlation_matrix": {
+    "n_features": 17,
+    "path": "data\\processed\\feature_correlation_matrix.tsv",
+    "n_rows": 119,
+    "pairs_above_0.5": [
+      {
+        "a": "freq_count",
+        "b": "freq_frequency",
+        "spearman": 0.9996,
+        "n_complete": 119
+      },
+      {
+        "a": "freq_count",
+        "b": "freq_observed",
+        "spearman": 0.9977,
+        "n_complete": 119
+      },
+      {
+        "a": "freq_frequency",
+        "b": "freq_observed",
+        "spearman": 0.9974,
+        "n_complete": 119
+      },
+      {
+        "a": "esm_masked_marginal",
+        "b": "esm_ref_logprob",
+        "spearman": -0.8892,
+        "n_complete": 119
+      },
+      {
+        "a": "cons_site_variability",
+        "b": "freq_frequency",
+        "spearman": 0.8877,
+        "n_complete": 119
+      },
+      {
+        "a": "cons_site_variability",
+        "b": "freq_count",
+        "spearman": 0.8876,
+        "n_complete": 119
+      },
+      {
+        "a": "cons_site_variability",
+        "b": "freq_observed",
+        "spearman": 0.8855,
+        "n_complete": 119
+      },
+      {
+        "a": "esm_ref_logprob",
+        "b": "struct_dist_to_ligand",
+        "spearman": -0.6139,
+        "n_complete": 113
+      },
+      {
+        "a": "esm_masked_marginal",
+        "b": "struct_dist_to_ligand",
+        "spearman": 0.604,
+        "n_complete": 113
+      }
+    ]
+  },
+  "schemes": {
+    "leave_one_gene_out": {
+      "structure_only": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.7278,
+            "ci95": [
+              0.6186,
+              0.8223
+            ]
+          },
+          "random": {
+            "mean": 0.7298,
+            "ci95": [
+              0.6537,
+              0.7981
+            ]
+          },
+          "gap_random_minus_matched": 0.002
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5852,
+            "ci95": [
+              0.5038,
+              0.6889
+            ]
+          },
+          "random": {
+            "mean": 0.5893,
+            "ci95": [
+              0.5038,
+              0.7057
+            ]
+          },
+          "gap_random_minus_matched": 0.0041
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.3937,
+            "ci95": [
+              0.1887,
+              0.5889
+            ]
+          },
+          "random": {
+            "mean": 0.3996,
+            "ci95": [
+              0.2273,
+              0.5387
+            ]
+          },
+          "gap_random_minus_matched": 0.0059
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "structure_only_forest": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.7547,
+            "ci95": [
+              0.6117,
+              0.8539
+            ]
+          },
+          "random": {
+            "mean": 0.7539,
+            "ci95": [
+              0.6331,
+              0.8494
+            ]
+          },
+          "gap_random_minus_matched": -0.0008
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5358,
+            "ci95": [
+              0.4921,
+              0.6078
+            ]
+          },
+          "random": {
+            "mean": 0.5407,
+            "ci95": [
+              0.4921,
+              0.62
+            ]
+          },
+          "gap_random_minus_matched": 0.0049
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.3526,
+            "ci95": [
+              0.1717,
+              0.5421
+            ]
+          },
+          "random": {
+            "mean": 0.3426,
+            "ci95": [
+              0.1482,
+              0.5216
+            ]
+          },
+          "gap_random_minus_matched": -0.01
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "full_model": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.6238,
+            "ci95": [
+              0.5173,
+              0.7471
+            ]
+          },
+          "random": {
+            "mean": 0.6209,
+            "ci95": [
+              0.5219,
+              0.7107
+            ]
+          },
+          "gap_random_minus_matched": -0.0029
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.547,
+            "ci95": [
+              0.5039,
+              0.6023
+            ]
+          },
+          "random": {
+            "mean": 0.5389,
+            "ci95": [
+              0.5,
+              0.5849
+            ]
+          },
+          "gap_random_minus_matched": -0.0081
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.2502,
+            "ci95": [
+              -0.0119,
+              0.5055
+            ]
+          },
+          "random": {
+            "mean": 0.2081,
+            "ci95": [
+              -0.0052,
+              0.44
+            ]
+          },
+          "gap_random_minus_matched": -0.0421
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "full_model_forest": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.6928,
+            "ci95": [
+              0.5884,
+              0.7865
+            ]
+          },
+          "random": {
+            "mean": 0.6932,
+            "ci95": [
+              0.5816,
+              0.7811
+            ]
+          },
+          "gap_random_minus_matched": 0.0004
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5106,
+            "ci95": [
+              0.4921,
+              0.5636
+            ]
+          },
+          "random": {
+            "mean": 0.5116,
+            "ci95": [
+              0.4921,
+              0.5691
+            ]
+          },
+          "gap_random_minus_matched": 0.001
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.2639,
+            "ci95": [
+              0.0299,
+              0.4911
+            ]
+          },
+          "random": {
+            "mean": 0.2648,
+            "ci95": [
+              -0.007,
+              0.4971
+            ]
+          },
+          "gap_random_minus_matched": 0.0009
+        },
+        "prevalence_both_arms": 0.5
+      }
+    },
+    "position_blocks": {
+      "structure_only": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.753,
+            "ci95": [
+              0.6656,
+              0.8234
+            ]
+          },
+          "random": {
+            "mean": 0.7553,
+            "ci95": [
+              0.6831,
+              0.8327
+            ]
+          },
+          "gap_random_minus_matched": 0.0023
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5848,
+            "ci95": [
+              0.5161,
+              0.6596
+            ]
+          },
+          "random": {
+            "mean": 0.5894,
+            "ci95": [
+              0.5204,
+              0.7045
+            ]
+          },
+          "gap_random_minus_matched": 0.0046
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.4452,
+            "ci95": [
+              0.2817,
+              0.5699
+            ]
+          },
+          "random": {
+            "mean": 0.4396,
+            "ci95": [
+              0.2678,
+              0.5779
+            ]
+          },
+          "gap_random_minus_matched": -0.0056
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "structure_only_forest": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.7684,
+            "ci95": [
+              0.6797,
+              0.8702
+            ]
+          },
+          "random": {
+            "mean": 0.7555,
+            "ci95": [
+              0.6293,
+              0.8503
+            ]
+          },
+          "gap_random_minus_matched": -0.0129
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5535,
+            "ci95": [
+              0.4921,
+              0.6396
+            ]
+          },
+          "random": {
+            "mean": 0.5423,
+            "ci95": [
+              0.4921,
+              0.6266
+            ]
+          },
+          "gap_random_minus_matched": -0.0112
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.4004,
+            "ci95": [
+              0.2224,
+              0.5693
+            ]
+          },
+          "random": {
+            "mean": 0.3749,
+            "ci95": [
+              0.1581,
+              0.5496
+            ]
+          },
+          "gap_random_minus_matched": -0.0255
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "full_model": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.7063,
+            "ci95": [
+              0.5987,
+              0.8026
+            ]
+          },
+          "random": {
+            "mean": 0.6929,
+            "ci95": [
+              0.5715,
+              0.8018
+            ]
+          },
+          "gap_random_minus_matched": -0.0134
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5539,
+            "ci95": [
+              0.5082,
+              0.6142
+            ]
+          },
+          "random": {
+            "mean": 0.5514,
+            "ci95": [
+              0.5039,
+              0.6266
+            ]
+          },
+          "gap_random_minus_matched": -0.0025
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.3685,
+            "ci95": [
+              0.135,
+              0.6036
+            ]
+          },
+          "random": {
+            "mean": 0.3548,
+            "ci95": [
+              0.169,
+              0.5796
+            ]
+          },
+          "gap_random_minus_matched": -0.0137
+        },
+        "prevalence_both_arms": 0.5
+      },
+      "full_model_forest": {
+        "n_draws_matched": 100,
+        "n_draws_random": 100,
+        "median_subset_size": 64,
+        "per_bin_counts": {
+          "0": 0,
+          "1": 32
+        },
+        "average_precision": {
+          "matched": {
+            "mean": 0.7541,
+            "ci95": [
+              0.6395,
+              0.8364
+            ]
+          },
+          "random": {
+            "mean": 0.7389,
+            "ci95": [
+              0.6118,
+              0.8168
+            ]
+          },
+          "gap_random_minus_matched": -0.0152
+        },
+        "precision_at_95_recall": {
+          "matched": {
+            "mean": 0.5323,
+            "ci95": [
+              0.4921,
+              0.6483
+            ]
+          },
+          "random": {
+            "mean": 0.5212,
+            "ci95": [
+              0.4921,
+              0.5908
+            ]
+          },
+          "gap_random_minus_matched": -0.0111
+        },
+        "spearman": {
+          "matched": {
+            "mean": 0.4276,
+            "ci95": [
+              0.1802,
+              0.622
+            ]
+          },
+          "random": {
+            "mean": 0.3932,
+            "ci95": [
+              0.1473,
+              0.5901
+            ]
+          },
+          "gap_random_minus_matched": -0.0344
+        },
+        "prevalence_both_arms": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,3428 @@
+{
+  "seed": 20261102,
+  "label_sets": {
+    "primary_tier_A": {
+      "n": 119,
+      "n_observed_in_population": 14,
+      "gate_4": {
+        "leave_one_gene_out": {
+          "frequency_only_spearman": -0.1487,
+          "best_other": "staged:stage5_plus_esm/forest",
+          "best_other_spearman": 0.3361,
+          "difference": 0.4848,
+          "difference_ci": [
+            0.2463,
+            0.7082
+          ],
+          "beats_frequency_baseline": true
+        },
+        "position_blocks": {
+          "frequency_only_spearman": -0.0774,
+          "best_other": "baseline:structure_only/ridge",
+          "best_other_spearman": 0.4812,
+          "difference": 0.5586,
+          "difference_ci": [
+            0.3272,
+            0.7722
+          ],
+          "beats_frequency_baseline": true
+        }
+      },
+      "results": {
+        "leave_one_gene_out": {
+          "baseline:frequency_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.1502,
+              "rmse": 0.9088,
+              "auc": 0.4804,
+              "ap": 0.7153,
+              "spearman_ci": [
+                -0.3282,
+                0.0302
+              ],
+              "auc_ci": [
+                0.3509,
+                0.6037
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.1487,
+              "rmse": 0.7907,
+              "auc": 0.4804,
+              "ap": 0.7153,
+              "spearman_ci": [
+                -0.3347,
+                0.0283
+              ],
+              "auc_ci": [
+                0.3532,
+                0.6034
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:conservation_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.2279,
+              "rmse": 0.9172,
+              "auc": 0.4359,
+              "ap": 0.7153,
+              "spearman_ci": [
+                -0.4054,
+                -0.0399
+              ],
+              "auc_ci": [
+                0.3219,
+                0.5568
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.2487,
+              "rmse": 0.7627,
+              "auc": 0.6861,
+              "ap": 0.829,
+              "spearman_ci": [
+                0.0721,
+                0.403
+              ],
+              "auc_ci": [
+                0.5778,
+                0.7908
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:blosum_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.2539,
+              "rmse": 0.8064,
+              "auc": 0.3903,
+              "ap": 0.6868,
+              "spearman_ci": [
+                -0.4249,
+                -0.0739
+              ],
+              "auc_ci": [
+                0.2767,
+                0.5093
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.0896,
+              "rmse": 0.8108,
+              "auc": 0.4957,
+              "ap": 0.7397,
+              "spearman_ci": [
+                -0.2696,
+                0.0931
+              ],
+              "auc_ci": [
+                0.3716,
+                0.6146
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:properties_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0265,
+              "rmse": 0.8081,
+              "auc": 0.4591,
+              "ap": 0.7225,
+              "spearman_ci": [
+                -0.22,
+                0.1666
+              ],
+              "auc_ci": [
+                0.3366,
+                0.576
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 1.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.0525,
+              "rmse": 0.855,
+              "auc": 0.4659,
+              "ap": 0.7361,
+              "spearman_ci": [
+                -0.2485,
+                0.1282
+              ],
+              "auc_ci": [
+                0.3498,
+                0.5832
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "baseline:structure_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.2861,
+              "rmse": 0.7483,
+              "auc": 0.7552,
+              "ap": 0.8742,
+              "spearman_ci": [
+                0.1112,
+                0.4485
+              ],
+              "auc_ci": [
+                0.6507,
+                0.8501
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3089,
+              "rmse": 0.7743,
+              "auc": 0.7606,
+              "ap": 0.8677,
+              "spearman_ci": [
+                0.1367,
+                0.4688
+              ],
+              "auc_ci": [
+                0.6458,
+                0.8584
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:esm_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.1378,
+              "rmse": 0.7749,
+              "auc": 0.5955,
+              "ap": 0.7964,
+              "spearman_ci": [
+                -0.0469,
+                0.3202
+              ],
+              "auc_ci": [
+                0.4787,
+                0.7092
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3352,
+              "rmse": 0.7076,
+              "auc": 0.6433,
+              "ap": 0.8479,
+              "spearman_ci": [
+                0.1563,
+                0.5014
+              ],
+              "auc_ci": [
+                0.5373,
+                0.7468
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage1_freq": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.1502,
+              "rmse": 0.9088,
+              "auc": 0.4804,
+              "ap": 0.7153,
+              "spearman_ci": [
+                -0.3384,
+                0.0319
+              ],
+              "auc_ci": [
+                0.3435,
+                0.6066
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.1487,
+              "rmse": 0.7907,
+              "auc": 0.4804,
+              "ap": 0.7153,
+              "spearman_ci": [
+                -0.3379,
+                0.0366
+              ],
+              "auc_ci": [
+                0.3526,
+                0.6076
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage2_freq_cons": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.1973,
+              "rmse": 0.8322,
+              "auc": 0.4468,
+              "ap": 0.7207,
+              "spearman_ci": [
+                -0.3712,
+                -0.014
+              ],
+              "auc_ci": [
+                0.3292,
+                0.5686
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3358,
+              "rmse": 0.7631,
+              "auc": 0.7229,
+              "ap": 0.8684,
+              "spearman_ci": [
+                0.1702,
+                0.483
+              ],
+              "auc_ci": [
+                0.6242,
+                0.8134
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage3_freq_cons_prop": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0489,
+              "rmse": 0.85,
+              "auc": 0.4626,
+              "ap": 0.7273,
+              "spearman_ci": [
+                -0.2158,
+                0.141
+              ],
+              "auc_ci": [
+                0.3596,
+                0.5802
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.0314,
+              "rmse": 0.8202,
+              "auc": 0.5086,
+              "ap": 0.7648,
+              "spearman_ci": [
+                -0.2202,
+                0.1543
+              ],
+              "auc_ci": [
+                0.3915,
+                0.6267
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage4_plus_structure": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.1547,
+              "rmse": 0.7772,
+              "auc": 0.653,
+              "ap": 0.8347,
+              "spearman_ci": [
+                -0.0276,
+                0.3401
+              ],
+              "auc_ci": [
+                0.5423,
+                0.7597
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.0426,
+              "rmse": 0.8174,
+              "auc": 0.6473,
+              "ap": 0.8107,
+              "spearman_ci": [
+                -0.1577,
+                0.239
+              ],
+              "auc_ci": [
+                0.5249,
+                0.7575
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage5_plus_esm": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.211,
+              "rmse": 0.774,
+              "auc": 0.6674,
+              "ap": 0.839,
+              "spearman_ci": [
+                0.0143,
+                0.3927
+              ],
+              "auc_ci": [
+                0.5607,
+                0.7674
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3361,
+              "rmse": 0.7172,
+              "auc": 0.7267,
+              "ap": 0.8812,
+              "spearman_ci": [
+                0.1524,
+                0.5148
+              ],
+              "auc_ci": [
+                0.6263,
+                0.8189
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          }
+        },
+        "position_blocks": {
+          "baseline:frequency_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0774,
+              "rmse": 1.0864,
+              "auc": 0.5027,
+              "ap": 0.7482,
+              "spearman_ci": [
+                -0.26,
+                0.0985
+              ],
+              "auc_ci": [
+                0.3779,
+                0.6177
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.1005,
+              "rmse": 0.7624,
+              "auc": 0.4693,
+              "ap": 0.7323,
+              "spearman_ci": [
+                -0.2742,
+                0.0728
+              ],
+              "auc_ci": [
+                0.3503,
+                0.5952
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:conservation_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0728,
+              "rmse": 0.7726,
+              "auc": 0.452,
+              "ap": 0.7293,
+              "spearman_ci": [
+                -0.2396,
+                0.0957
+              ],
+              "auc_ci": [
+                0.3337,
+                0.5599
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.1047,
+              "rmse": 0.8196,
+              "auc": 0.5821,
+              "ap": 0.765,
+              "spearman_ci": [
+                -0.0875,
+                0.289
+              ],
+              "auc_ci": [
+                0.4613,
+                0.7037
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "baseline:blosum_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.1575,
+              "rmse": 0.7851,
+              "auc": 0.4533,
+              "ap": 0.7171,
+              "spearman_ci": [
+                -0.3308,
+                0.0251
+              ],
+              "auc_ci": [
+                0.3285,
+                0.5774
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.1327,
+              "rmse": 0.7683,
+              "auc": 0.5954,
+              "ap": 0.7981,
+              "spearman_ci": [
+                -0.045,
+                0.2975
+              ],
+              "auc_ci": [
+                0.4777,
+                0.7129
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:properties_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0686,
+              "rmse": 0.8091,
+              "auc": 0.477,
+              "ap": 0.7508,
+              "spearman_ci": [
+                -0.2473,
+                0.1123
+              ],
+              "auc_ci": [
+                0.3585,
+                0.5905
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 1.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.1328,
+              "rmse": 0.8182,
+              "auc": 0.4655,
+              "ap": 0.7468,
+              "spearman_ci": [
+                -0.3087,
+                0.0522
+              ],
+              "auc_ci": [
+                0.3551,
+                0.5753
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:structure_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.4812,
+              "rmse": 0.7204,
+              "auc": 0.7947,
+              "ap": 0.9047,
+              "spearman_ci": [
+                0.3044,
+                0.6228
+              ],
+              "auc_ci": [
+                0.691,
+                0.886
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.4114,
+              "rmse": 0.7223,
+              "auc": 0.8069,
+              "ap": 0.916,
+              "spearman_ci": [
+                0.2404,
+                0.5681
+              ],
+              "auc_ci": [
+                0.7085,
+                0.8897
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:esm_only": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.3053,
+              "rmse": 0.742,
+              "auc": 0.6602,
+              "ap": 0.8475,
+              "spearman_ci": [
+                0.1266,
+                0.486
+              ],
+              "auc_ci": [
+                0.5585,
+                0.7584
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3635,
+              "rmse": 0.6931,
+              "auc": 0.6356,
+              "ap": 0.8358,
+              "spearman_ci": [
+                0.1901,
+                0.5343
+              ],
+              "auc_ci": [
+                0.5301,
+                0.7443
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage1_freq": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0774,
+              "rmse": 1.0864,
+              "auc": 0.5027,
+              "ap": 0.7482,
+              "spearman_ci": [
+                -0.2409,
+                0.0951
+              ],
+              "auc_ci": [
+                0.3867,
+                0.6213
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": -0.1005,
+              "rmse": 0.7624,
+              "auc": 0.4693,
+              "ap": 0.7323,
+              "spearman_ci": [
+                -0.2782,
+                0.0778
+              ],
+              "auc_ci": [
+                0.3477,
+                0.5858
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage2_freq_cons": {
+            "ridge": {
+              "n": 119,
+              "spearman": -0.0753,
+              "rmse": 0.9136,
+              "auc": 0.525,
+              "ap": 0.7576,
+              "spearman_ci": [
+                -0.2578,
+                0.1031
+              ],
+              "auc_ci": [
+                0.4024,
+                0.647
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.127,
+              "rmse": 0.8169,
+              "auc": 0.5997,
+              "ap": 0.7633,
+              "spearman_ci": [
+                -0.0641,
+                0.3143
+              ],
+              "auc_ci": [
+                0.4717,
+                0.7265
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage3_freq_cons_prop": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.0098,
+              "rmse": 1.6003,
+              "auc": 0.5223,
+              "ap": 0.7706,
+              "spearman_ci": [
+                -0.1697,
+                0.1814
+              ],
+              "auc_ci": [
+                0.4018,
+                0.638
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.0069,
+              "rmse": 0.7915,
+              "auc": 0.5568,
+              "ap": 0.7856,
+              "spearman_ci": [
+                -0.1668,
+                0.1723
+              ],
+              "auc_ci": [
+                0.4456,
+                0.6639
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage4_plus_structure": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.3006,
+              "rmse": 0.787,
+              "auc": 0.7414,
+              "ap": 0.8681,
+              "spearman_ci": [
+                0.1271,
+                0.472
+              ],
+              "auc_ci": [
+                0.6352,
+                0.8413
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 1.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.3265,
+              "rmse": 0.7376,
+              "auc": 0.7504,
+              "ap": 0.8864,
+              "spearman_ci": [
+                0.1521,
+                0.4945
+              ],
+              "auc_ci": [
+                0.6474,
+                0.8463
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage5_plus_esm": {
+            "ridge": {
+              "n": 119,
+              "spearman": 0.3894,
+              "rmse": 0.7188,
+              "auc": 0.7529,
+              "ap": 0.8872,
+              "spearman_ci": [
+                0.2082,
+                0.5492
+              ],
+              "auc_ci": [
+                0.653,
+                0.8427
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 119,
+              "spearman": 0.4633,
+              "rmse": 0.6814,
+              "auc": 0.7676,
+              "ap": 0.8934,
+              "spearman_ci": [
+                0.2771,
+                0.6133
+              ],
+              "auc_ci": [
+                0.6678,
+                0.8564
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "secondary_all_tiers": {
+      "n": 235,
+      "n_observed_in_population": 30,
+      "gate_4": {
+        "leave_one_gene_out": {
+          "frequency_only_spearman": -0.0346,
+          "best_other": "baseline:structure_only/forest",
+          "best_other_spearman": 0.5497,
+          "difference": 0.5843,
+          "difference_ci": [
+            0.4296,
+            0.7342
+          ],
+          "beats_frequency_baseline": true
+        },
+        "position_blocks": {
+          "frequency_only_spearman": -0.0421,
+          "best_other": "staged:stage4_plus_structure/ridge",
+          "best_other_spearman": 0.492,
+          "difference": 0.5341,
+          "difference_ci": [
+            0.3819,
+            0.691
+          ],
+          "beats_frequency_baseline": true
+        }
+      },
+      "results": {
+        "leave_one_gene_out": {
+          "baseline:frequency_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": -0.0422,
+              "rmse": 0.8631,
+              "auc": 0.5808,
+              "ap": 0.6951,
+              "spearman_ci": [
+                -0.1764,
+                0.0984
+              ],
+              "auc_ci": [
+                0.5016,
+                0.6599
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": -0.0346,
+              "rmse": 0.8632,
+              "auc": 0.5754,
+              "ap": 0.6905,
+              "spearman_ci": [
+                -0.1709,
+                0.0988
+              ],
+              "auc_ci": [
+                0.492,
+                0.6572
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:conservation_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": -0.0795,
+              "rmse": 0.8933,
+              "auc": 0.4962,
+              "ap": 0.6909,
+              "spearman_ci": [
+                -0.2082,
+                0.0514
+              ],
+              "auc_ci": [
+                0.4201,
+                0.5736
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.2693,
+              "rmse": 0.9135,
+              "auc": 0.6548,
+              "ap": 0.7774,
+              "spearman_ci": [
+                0.1469,
+                0.3768
+              ],
+              "auc_ci": [
+                0.5782,
+                0.7221
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "baseline:blosum_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.0699,
+              "rmse": 0.8589,
+              "auc": 0.5236,
+              "ap": 0.6817,
+              "spearman_ci": [
+                -0.0536,
+                0.1972
+              ],
+              "auc_ci": [
+                0.4396,
+                0.6064
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": -0.0127,
+              "rmse": 0.8575,
+              "auc": 0.5169,
+              "ap": 0.6917,
+              "spearman_ci": [
+                -0.1444,
+                0.1176
+              ],
+              "auc_ci": [
+                0.4364,
+                0.6002
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:properties_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.0801,
+              "rmse": 0.8421,
+              "auc": 0.5129,
+              "ap": 0.7179,
+              "spearman_ci": [
+                -0.0563,
+                0.2168
+              ],
+              "auc_ci": [
+                0.4341,
+                0.593
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.1599,
+              "rmse": 0.8424,
+              "auc": 0.5709,
+              "ap": 0.7211,
+              "spearman_ci": [
+                0.0288,
+                0.2952
+              ],
+              "auc_ci": [
+                0.4909,
+                0.6522
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "baseline:structure_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.2357,
+              "rmse": 0.8414,
+              "auc": 0.7223,
+              "ap": 0.8154,
+              "spearman_ci": [
+                0.106,
+                0.355
+              ],
+              "auc_ci": [
+                0.6508,
+                0.7932
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.5497,
+              "rmse": 0.7398,
+              "auc": 0.8047,
+              "ap": 0.8742,
+              "spearman_ci": [
+                0.4494,
+                0.6335
+              ],
+              "auc_ci": [
+                0.7406,
+                0.8605
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:esm_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.2151,
+              "rmse": 0.8457,
+              "auc": 0.6337,
+              "ap": 0.7919,
+              "spearman_ci": [
+                0.0778,
+                0.3521
+              ],
+              "auc_ci": [
+                0.5615,
+                0.707
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.2007,
+              "rmse": 0.8707,
+              "auc": 0.6031,
+              "ap": 0.7603,
+              "spearman_ci": [
+                0.0817,
+                0.3204
+              ],
+              "auc_ci": [
+                0.5307,
+                0.6778
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage1_freq": {
+            "ridge": {
+              "n": 235,
+              "spearman": -0.0422,
+              "rmse": 0.8631,
+              "auc": 0.5808,
+              "ap": 0.6951,
+              "spearman_ci": [
+                -0.1755,
+                0.0909
+              ],
+              "auc_ci": [
+                0.4952,
+                0.6597
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": -0.0346,
+              "rmse": 0.8632,
+              "auc": 0.5754,
+              "ap": 0.6905,
+              "spearman_ci": [
+                -0.1718,
+                0.0992
+              ],
+              "auc_ci": [
+                0.4939,
+                0.654
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage2_freq_cons": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.0038,
+              "rmse": 0.8699,
+              "auc": 0.5508,
+              "ap": 0.7074,
+              "spearman_ci": [
+                -0.1257,
+                0.1255
+              ],
+              "auc_ci": [
+                0.4719,
+                0.6284
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.3167,
+              "rmse": 0.856,
+              "auc": 0.6857,
+              "ap": 0.7887,
+              "spearman_ci": [
+                0.2003,
+                0.4306
+              ],
+              "auc_ci": [
+                0.6106,
+                0.7523
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage3_freq_cons_prop": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.0583,
+              "rmse": 1.4169,
+              "auc": 0.5056,
+              "ap": 0.68,
+              "spearman_ci": [
+                -0.0741,
+                0.1944
+              ],
+              "auc_ci": [
+                0.4271,
+                0.5877
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.2456,
+              "rmse": 0.8173,
+              "auc": 0.5744,
+              "ap": 0.7277,
+              "spearman_ci": [
+                0.1099,
+                0.3676
+              ],
+              "auc_ci": [
+                0.4912,
+                0.6527
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage4_plus_structure": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.3084,
+              "rmse": 1.0198,
+              "auc": 0.7007,
+              "ap": 0.7902,
+              "spearman_ci": [
+                0.1737,
+                0.4325
+              ],
+              "auc_ci": [
+                0.6254,
+                0.7707
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.3403,
+              "rmse": 0.811,
+              "auc": 0.6956,
+              "ap": 0.8055,
+              "spearman_ci": [
+                0.2222,
+                0.4524
+              ],
+              "auc_ci": [
+                0.6239,
+                0.7654
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage5_plus_esm": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.357,
+              "rmse": 0.8228,
+              "auc": 0.7304,
+              "ap": 0.8454,
+              "spearman_ci": [
+                0.2318,
+                0.4706
+              ],
+              "auc_ci": [
+                0.6646,
+                0.7919
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.3396,
+              "rmse": 0.8077,
+              "auc": 0.6705,
+              "ap": 0.7957,
+              "spearman_ci": [
+                0.2182,
+                0.4507
+              ],
+              "auc_ci": [
+                0.5956,
+                0.7425
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          }
+        },
+        "position_blocks": {
+          "baseline:frequency_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": -0.0421,
+              "rmse": 0.8412,
+              "auc": 0.4976,
+              "ap": 0.6514,
+              "spearman_ci": [
+                -0.1845,
+                0.091
+              ],
+              "auc_ci": [
+                0.4067,
+                0.581
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": -0.0495,
+              "rmse": 0.8446,
+              "auc": 0.4962,
+              "ap": 0.6511,
+              "spearman_ci": [
+                -0.1837,
+                0.0879
+              ],
+              "auc_ci": [
+                0.4086,
+                0.5853
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:conservation_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.1861,
+              "rmse": 0.8373,
+              "auc": 0.557,
+              "ap": 0.6903,
+              "spearman_ci": [
+                0.0589,
+                0.3133
+              ],
+              "auc_ci": [
+                0.4723,
+                0.6448
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.0478,
+              "rmse": 0.886,
+              "auc": 0.5223,
+              "ap": 0.6569,
+              "spearman_ci": [
+                -0.0754,
+                0.1833
+              ],
+              "auc_ci": [
+                0.4425,
+                0.6056
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "baseline:blosum_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.1178,
+              "rmse": 0.838,
+              "auc": 0.5315,
+              "ap": 0.6976,
+              "spearman_ci": [
+                -0.009,
+                0.2361
+              ],
+              "auc_ci": [
+                0.4528,
+                0.6055
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.0142,
+              "rmse": 0.8425,
+              "auc": 0.4917,
+              "ap": 0.6905,
+              "spearman_ci": [
+                -0.1128,
+                0.1356
+              ],
+              "auc_ci": [
+                0.4119,
+                0.5685
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:properties_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.1855,
+              "rmse": 0.8318,
+              "auc": 0.5538,
+              "ap": 0.7273,
+              "spearman_ci": [
+                0.057,
+                0.3067
+              ],
+              "auc_ci": [
+                0.4719,
+                0.6278
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 0.1
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.1761,
+              "rmse": 0.8767,
+              "auc": 0.5938,
+              "ap": 0.7195,
+              "spearman_ci": [
+                0.0382,
+                0.3013
+              ],
+              "auc_ci": [
+                0.5136,
+                0.6726
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:structure_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.3855,
+              "rmse": 0.8122,
+              "auc": 0.7718,
+              "ap": 0.8593,
+              "spearman_ci": [
+                0.2663,
+                0.4916
+              ],
+              "auc_ci": [
+                0.7086,
+                0.8343
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.4879,
+              "rmse": 0.7949,
+              "auc": 0.7969,
+              "ap": 0.8888,
+              "spearman_ci": [
+                0.3837,
+                0.5807
+              ],
+              "auc_ci": [
+                0.7339,
+                0.8527
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "baseline:esm_only": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.2656,
+              "rmse": 0.8419,
+              "auc": 0.6559,
+              "ap": 0.8305,
+              "spearman_ci": [
+                0.1235,
+                0.4008
+              ],
+              "auc_ci": [
+                0.5825,
+                0.7248
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 1.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 0.1
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.2129,
+              "rmse": 0.8809,
+              "auc": 0.6019,
+              "ap": 0.7584,
+              "spearman_ci": [
+                0.079,
+                0.3491
+              ],
+              "auc_ci": [
+                0.5261,
+                0.6768
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "staged:stage1_freq": {
+            "ridge": {
+              "n": 235,
+              "spearman": -0.0421,
+              "rmse": 0.8412,
+              "auc": 0.4976,
+              "ap": 0.6514,
+              "spearman_ci": [
+                -0.1819,
+                0.0867
+              ],
+              "auc_ci": [
+                0.4129,
+                0.5817
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": -0.0495,
+              "rmse": 0.8446,
+              "auc": 0.4962,
+              "ap": 0.6511,
+              "spearman_ci": [
+                -0.1815,
+                0.0894
+              ],
+              "auc_ci": [
+                0.4136,
+                0.5838
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage2_freq_cons": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.2288,
+              "rmse": 0.8268,
+              "auc": 0.591,
+              "ap": 0.7102,
+              "spearman_ci": [
+                0.0984,
+                0.3598
+              ],
+              "auc_ci": [
+                0.5083,
+                0.6821
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.1322,
+              "rmse": 0.8625,
+              "auc": 0.5632,
+              "ap": 0.6707,
+              "spearman_ci": [
+                -0.0039,
+                0.2624
+              ],
+              "auc_ci": [
+                0.4782,
+                0.65
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                }
+              ]
+            }
+          },
+          "staged:stage3_freq_cons_prop": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.2918,
+              "rmse": 0.8035,
+              "auc": 0.6021,
+              "ap": 0.7643,
+              "spearman_ci": [
+                0.1701,
+                0.4138
+              ],
+              "auc_ci": [
+                0.5261,
+                0.6783
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.2536,
+              "rmse": 0.8381,
+              "auc": 0.6344,
+              "ap": 0.7559,
+              "spearman_ci": [
+                0.121,
+                0.3793
+              ],
+              "auc_ci": [
+                0.5549,
+                0.7118
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage4_plus_structure": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.492,
+              "rmse": 0.7659,
+              "auc": 0.7793,
+              "ap": 0.873,
+              "spearman_ci": [
+                0.3861,
+                0.5869
+              ],
+              "auc_ci": [
+                0.7171,
+                0.837
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 10.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.4598,
+              "rmse": 0.79,
+              "auc": 0.7894,
+              "ap": 0.8616,
+              "spearman_ci": [
+                0.34,
+                0.5667
+              ],
+              "auc_ci": [
+                0.7273,
+                0.8486
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 1.0
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          },
+          "staged:stage5_plus_esm": {
+            "ridge": {
+              "n": 235,
+              "spearman": 0.4709,
+              "rmse": 0.7752,
+              "auc": 0.7899,
+              "ap": 0.8839,
+              "spearman_ci": [
+                0.3467,
+                0.5814
+              ],
+              "auc_ci": [
+                0.7282,
+                0.8462
+              ],
+              "hyperparams": [
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                },
+                {
+                  "m__alpha": 100.0
+                }
+              ]
+            },
+            "forest": {
+              "n": 235,
+              "spearman": 0.4742,
+              "rmse": 0.7725,
+              "auc": 0.7586,
+              "ap": 0.8482,
+              "spearman_ci": [
+                0.3519,
+                0.581
+              ],
+              "auc_ci": [
+                0.6917,
+                0.8224
+              ],
+              "hyperparams": [
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 5,
+                  "m__max_features": 0.5
+                },
+                {
+                  "m__min_samples_leaf": 1,
+                  "m__max_features": 0.5
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
